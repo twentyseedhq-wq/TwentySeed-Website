@@ -1,6 +1,6 @@
 /* Grade-aware math curriculum, independent of UI. */
 (function(root){
-const limits=[5,10,20,100,1000,10000];
+const limits=[5,10,100,1000,10000,100000];
 function math(grade,kind,n,random=Math.random){
  if(!Number.isInteger(grade)||grade<0||grade>5||!Number.isInteger(n)||n<1||n>48)throw Error("Invalid grade or count");
  const pick=m=>Math.floor(random()*m)+1, rows=[];
@@ -9,7 +9,8 @@ function math(grade,kind,n,random=Math.random){
  if(kind==="Arithmetic"||kind==="Word problems"){
  const op=grade<2?pick(2):grade===2?pick(2):pick(4);
  if(op===2&&a<b)[a,b]=[b,a];
- if(op>=3){a=pick(grade===3?10:12);b=pick(12);}
+ if(grade===0&&op===1){a=pick(4);b=pick(5-a);}
+ if(op>=3){a=pick(grade===3?10:grade===4?99:999);b=pick(grade===5?99:12);}
  if(op===4)a*=b;
  answer=[a+b,a-b,a*b,a/b][op-1];
  q=kind==="Arithmetic"?a+" "+["+","−","×","÷"][op-1]+" "+b+" = ____":[
