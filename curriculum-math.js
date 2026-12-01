@@ -7,9 +7,9 @@ function math(grade,kind,n,random=Math.random){
  for(let i=0;i<n;i++){
  let a=pick(limits[grade]),b=pick(limits[grade]),q,answer;
  if(kind==="Arithmetic"||kind==="Word problems"){
- const op=grade<2?pick(2):grade===2?pick(2):pick(4);
+ const op=grade<3?pick(2):pick(4);
  if(op===2&&a<b)[a,b]=[b,a];
- if(grade===0&&op===1){a=pick(4);b=pick(5-a);}
+ if(op===1&&grade<=2){a=pick(limits[grade]-1);b=pick(limits[grade]-a);}
  if(op>=3){a=pick(grade===3?10:grade===4?99:999);b=pick(grade===5?99:12);}
  if(op===4)a*=b;
  answer=[a+b,a-b,a*b,a/b][op-1];
