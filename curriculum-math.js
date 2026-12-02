@@ -20,8 +20,8 @@ function math(grade,kind,n,random=Math.random){
  "Share "+a+" apples equally among "+b+" children. How many per child?"
  ][op-1];
  }else if(kind==="Geometry"){
- if(grade<2){const shapes=[["triangle",3],["square",4],["rectangle",4],["pentagon",5],["hexagon",6]];const s=shapes[pick(grade===0?3:5)-1];q="How many straight sides does a "+s[0]+" have?";answer=s[1];}
- else {a=pick(12);b=pick(12);const area=grade>=3&&pick(2)===1;q="A rectangle is "+a+" units long and "+b+" units wide. Find its "+(area?"area.":"perimeter.");answer=area?a*b:2*(a+b);}
+ if(grade<3){const shapes=[["triangle",3],["square",4],["rectangle",4],["pentagon",5],["hexagon",6]];const s=shapes[pick(grade===0?3:5)-1];q="How many straight sides does a "+s[0]+" have?";answer=s[1];}
+ else {a=pick(12);b=pick(12);const area=grade>=4&&pick(2)===1;q="A rectangle is "+a+" units long and "+b+" units wide. Find its "+(area?"area.":"perimeter.");answer=area?a*b:2*(a+b);}
  }else if(kind==="Telling time"){
  a=pick(12);b=grade===0?0:grade===1?(pick(2)-1)*30:grade===2?(pick(12)-1)*5:pick(60)-1;q=b===0?"Write "+a+" o’clock in digital time.":"Write "+b+" minutes after "+a+" o’clock in digital time.";answer=a+":"+String(b).padStart(2,"0");
  }else if(kind==="Money"){
@@ -29,7 +29,7 @@ function math(grade,kind,n,random=Math.random){
  }else if(kind==="Fractions"){
  const d=grade<2?2:grade===2?4:pick(10)+2;a=pick(d-1);b=pick(d-1);
  if(grade<3){q="A shape has "+d+" equal parts. "+a+" are shaded. What fraction is shaded?";answer=a+"/"+d;}
- else {const gcd=(x,y)=>y?gcd(y,x%y):x;const s=a+b,g=gcd(s,d);q=a+"/"+d+" + "+b+"/"+d+" = ____ (simplify)";answer=d/g===1?String(s/g):s/g+"/"+d/g;}
+ else {const gcd=(x,y)=>y?gcd(y,x%y):x;const e=grade===5?pick(10)+2:d;b=pick(e-1);const s=a*e+b*d,t=d*e,g=gcd(s,t);q=a+"/"+d+" + "+b+"/"+e+" = ____ (simplify)";answer=t/g===1?String(s/g):s/g+"/"+t/g;}
  }else throw Error("Unknown math worksheet");
  rows.push({q,a:String(answer)});
  }
