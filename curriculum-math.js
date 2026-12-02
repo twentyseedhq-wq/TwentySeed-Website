@@ -23,7 +23,7 @@ function math(grade,kind,n,random=Math.random){
  if(grade<2){const shapes=[["triangle",3],["square",4],["rectangle",4],["pentagon",5],["hexagon",6]];const s=shapes[pick(grade===0?3:5)-1];q="How many straight sides does a "+s[0]+" have?";answer=s[1];}
  else {a=pick(12);b=pick(12);const area=grade>=3&&pick(2)===1;q="A rectangle is "+a+" units long and "+b+" units wide. Find its "+(area?"area.":"perimeter.");answer=area?a*b:2*(a+b);}
  }else if(kind==="Telling time"){
- a=pick(12);b=grade===0?0:grade===1?(pick(2)-1)*30:grade===2?(pick(12)-1)*5:pick(60)-1;q=b+" minutes after "+a+" o’clock";answer=a+":"+String(b).padStart(2,"0");
+ a=pick(12);b=grade===0?0:grade===1?(pick(2)-1)*30:grade===2?(pick(12)-1)*5:pick(60)-1;q=b===0?"Write "+a+" o’clock in digital time.":"Write "+b+" minutes after "+a+" o’clock in digital time.";answer=a+":"+String(b).padStart(2,"0");
  }else if(kind==="Money"){
  a=pick(grade<2?5:12);b=pick(10);const coin=grade===0?1:grade===1?5:25;q=a+" "+(coin===1?"pennies":coin===5?"nickels":"quarters")+(grade>=2?" and "+b+" dimes":"")+". Total cents?";answer=a*coin+(grade>=2?10*b:0);
  }else if(kind==="Fractions"){
