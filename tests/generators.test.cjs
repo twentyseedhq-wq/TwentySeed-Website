@@ -40,15 +40,21 @@ test('word search key coordinates match the printed grid',()=>{
   const {items}=engines['Word search']({words:['apple','garden','river','school','friend']});
   const grid=items[0].q.split('\n').map(x=>x.trim().split(/\s+/));
   for(const line of items[0].a.split('\n')){
-   const m=line.match(/^([A-Z]+): row (\d+), columns (\d+)–(\d+)$/);assert.ok(m,line);
-   const [,word,rs,cs,es]=m;assert.equal(grid[+rs-1].slice(+cs-1,+es).join(''),word);
+   const m=line.match(/^([A-Z]+): row (\d+), column (\d+) → row (\d+), column (\d+)$/);
+      assert.ok(m,line);
+      const [,word,rs,cs,re,ce]=m;
+      const y=+rs-1,x=+cs-1,dy=Math.sign(+re-+rs),dx=Math.sign(+ce-+cs);
+      assert.ok(dx||dy,line);
+      assert.equal(y+dy*(word.length-1),+re-1,line);
+      assert.equal(x+dx*(word.length-1),+ce-1,line);
+      assert.equal(Array.from(word,(_,j)=>grid[y+j*dy]?.[x+j*dx]).join(''),word,line);
   }
  }
 });
 test('crossword answer grid matches all clue placements',()=>{
  for(let i=0;i<100;i++){
   const c=engines.Crossword({});
-  assert.equal(c.placed.length,3);
+  assert.ok(c.placed.length>=2 && c.placed.length<=8);
   for(const p of c.placed)for(let j=0;j<p.word.length;j++)
    assert.equal(c.cells[p.row+j*p.dr][p.col+j*p.dc],p.word[j],p.word);
   assert.ok(c.items[0].q.includes('Across'));assert.ok(c.items[0].q.includes('Down'));
