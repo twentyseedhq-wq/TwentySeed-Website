@@ -5,9 +5,9 @@ test('crossword clue answers are recoverable from printed key, with valid crossi
  for(let i=0;i<200;i++){
   const {items,cells,placed}=engines.Crossword({});
   const [sheet]=items;
-  assert.match(sheet.q,/Across\n1\./);
-  assert.match(sheet.q,/Down\n1\./);
-  const answerGrid=sheet.a.split('\n\nAcross:')[0].split('\n');
+  assert.match(sheet.q,/Across\n\d+\./);
+  assert.match(sheet.q,/Down\n\d+\./);
+  const answerGrid=sheet.a.split('\n').slice(0,cells.length).map(row=>row.trim().split(/\s+/));
   assert.equal(answerGrid.length,cells.length);
   for(const entry of placed){
    assert.ok(entry.clue.length>4);
@@ -15,12 +15,14 @@ test('crossword clue answers are recoverable from printed key, with valid crossi
    for(let j=0;j<entry.word.length;j++){
     const y=entry.row+j*entry.dr,x=entry.col+j*entry.dc;
     assert.equal(cells[y][x],entry.word[j]);
-    assert.ok(answerGrid[y].includes(entry.word[j]));
+    assert.equal(answerGrid[y][x],entry.word[j]);
+    assert.ok(sheet.a.includes(entry.number+' '+(entry.dc?'Across':'Down')+': '+entry.word));
    }
   }
-  const [down,top,bottom]=placed;
-  assert.equal(top.word[0],down.word[0]);
-  assert.equal(bottom.word[0],down.word.at(-1));
+  const coords=p=>Array.from(p.word,(_,j)=>(p.row+j*p.dr)+','+(p.col+j*p.dc));
+  const reached=new Set([0]);
+  for(let pass=0;pass<placed.length;pass++) for(let j=0;j<placed.length;j++) if([...reached].some(k=>placed[k].dr!==placed[j].dr && coords(placed[k]).some(c=>coords(placed[j]).includes(c)))) reached.add(j);
+  assert.equal(reached.size,placed.length);
  }
 });
 test('all generators reject undefined and NaN output across supported settings',()=>{
