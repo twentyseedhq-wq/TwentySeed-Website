@@ -19,7 +19,7 @@ test('fraction answers are reduced and mathematically correct', () => {
   }
 });
 
-test('word search answers identify actual horizontal word positions', () => {
+test('word search answers identify actual word positions in all directions', () => {
   for(let run=0;run<100;run++) {
     const result=engines['Word search']({words:['apple','garden','bee','tree','sun','dog','cat']});
     assert.equal(result.items.length,1);
@@ -30,12 +30,14 @@ test('word search answers identify actual horizontal word positions', () => {
     const lines=a.split('\n');
     assert.equal(lines.length,7);
     for(const line of lines) {
-      const m=line.match(/^([A-Z]+): row (\d+), columns (\d+)–(\d+)$/);
+      const m=line.match(/^([A-Z]+): row (\d+), column (\d+) → row (\d+), column (\d+)$/);
       assert.ok(m,line);
-      const [,word,rs,cs,es]=m;
-      const row=Number(rs)-1,start=Number(cs)-1,end=Number(es);
-      assert.ok(row>=0&&row<15&&start>=0&&end<=15,line);
-      assert.equal(rows[row].slice(start,end).join(''),word,line);
+      const [,word,rs,cs,re,ce]=m;
+      const y=+rs-1,x=+cs-1,dy=Math.sign(+re-+rs),dx=Math.sign(+ce-+cs);
+      assert.ok(dx||dy,line);
+      assert.equal(y+dy*(word.length-1),+re-1,line);
+      assert.equal(x+dx*(word.length-1),+ce-1,line);
+      assert.equal(Array.from(word,(_,j)=>rows[y+j*dy]?.[x+j*dx]).join(''),word,line);
     }
   }
 });
