@@ -1,0 +1,48 @@
+{
+  "grade": 0,
+  "target": 250,
+  "entries": [
+    {
+      "word": "cat",
+      "partOfSpeech": "noun",
+      "definition": "A small animal that often purrs.",
+      "clue": "A pet that says meow",
+      "phonics": "short a"
+    },
+    {
+      "word": "bed",
+      "partOfSpeech": "noun",
+      "definition": "A place to sleep.",
+      "clue": "Where you sleep",
+      "phonics": "short e"
+    },
+    {
+      "word": "pig",
+      "partOfSpeech": "noun",
+      "definition": "A farm animal with a snout.",
+      "clue": "An animal that oinks",
+      "phonics": "short i"
+    },
+    {
+      "word": "dog",
+      "partOfSpeech": "noun",
+      "definition": "An animal often kept as a pet.",
+      "clue": "A pet that barks",
+      "phonics": "short o"
+    },
+    {
+      "word": "sun",
+      "partOfSpeech": "noun",
+      "definition": "The star that lights our day.",
+      "clue": "It shines in the daytime sky",
+      "phonics": "short u"
+    },
+    {
+      "word": "run",
+      "partOfSpeech": "verb",
+      "definition": "To move quickly on your feet.",
+      "clue": "Move faster than a walk",
+      "phonics": "short u"
+    }
+  ]
+}
