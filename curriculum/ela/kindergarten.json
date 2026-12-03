@@ -1,0 +1,286 @@
+{
+  "grade": 0,
+  "target": 250,
+  "entries": [
+    {
+      "word": "cat",
+      "partOfSpeech": "noun",
+      "definition": "A small animal that often purrs.",
+      "clue": "A pet that says meow",
+      "phonics": "short a"
+    },
+    {
+      "word": "bed",
+      "partOfSpeech": "noun",
+      "definition": "A place to sleep.",
+      "clue": "Where you sleep",
+      "phonics": "short e"
+    },
+    {
+      "word": "pig",
+      "partOfSpeech": "noun",
+      "definition": "A farm animal with a snout.",
+      "clue": "An animal that oinks",
+      "phonics": "short i"
+    },
+    {
+      "word": "dog",
+      "partOfSpeech": "noun",
+      "definition": "An animal often kept as a pet.",
+      "clue": "A pet that barks",
+      "phonics": "short o"
+    },
+    {
+      "word": "sun",
+      "partOfSpeech": "noun",
+      "definition": "The star that lights our day.",
+      "clue": "It shines in the daytime sky",
+      "phonics": "short u"
+    },
+    {
+      "word": "run",
+      "partOfSpeech": "verb",
+      "definition": "To move quickly on your feet.",
+      "clue": "Move faster than a walk",
+      "phonics": "short u"
+    },
+    {
+      "word": "hat",
+      "partOfSpeech": "noun",
+      "definition": "A covering worn on your head.",
+      "clue": "Wear this on your head",
+      "phonics": "short a"
+    },
+    {
+      "word": "mat",
+      "partOfSpeech": "noun",
+      "definition": "A small flat covering for a floor.",
+      "clue": "Wipe your feet here",
+      "phonics": "short a"
+    },
+    {
+      "word": "rat",
+      "partOfSpeech": "noun",
+      "definition": "A rodent larger than a mouse.",
+      "clue": "A rodent with a long tail",
+      "phonics": "short a"
+    },
+    {
+      "word": "fan",
+      "partOfSpeech": "noun",
+      "definition": "A device that moves air.",
+      "clue": "It blows air to cool you",
+      "phonics": "short a"
+    },
+    {
+      "word": "pan",
+      "partOfSpeech": "noun",
+      "definition": "A shallow container used for cooking.",
+      "clue": "Cook an egg in this",
+      "phonics": "short a"
+    },
+    {
+      "word": "map",
+      "partOfSpeech": "noun",
+      "definition": "A drawing that shows where places are.",
+      "clue": "Use this to find a road",
+      "phonics": "short a"
+    },
+    {
+      "word": "tap",
+      "partOfSpeech": "verb",
+      "definition": "To hit something lightly.",
+      "clue": "Touch a drum lightly",
+      "phonics": "short a"
+    },
+    {
+      "word": "nap",
+      "partOfSpeech": "noun",
+      "definition": "A short sleep during the day.",
+      "clue": "A little daytime sleep",
+      "phonics": "short a"
+    },
+    {
+      "word": "bag",
+      "partOfSpeech": "noun",
+      "definition": "A container used to carry things.",
+      "clue": "Carry your lunch in this",
+      "phonics": "short a"
+    },
+    {
+      "word": "jam",
+      "partOfSpeech": "noun",
+      "definition": "A sweet spread made from fruit.",
+      "clue": "A fruity spread for toast",
+      "phonics": "short a"
+    },
+    {
+      "word": "pen",
+      "partOfSpeech": "noun",
+      "definition": "A tool that writes with ink.",
+      "clue": "Write with ink using this",
+      "phonics": "short e"
+    },
+    {
+      "word": "hen",
+      "partOfSpeech": "noun",
+      "definition": "An adult female chicken.",
+      "clue": "A female chicken",
+      "phonics": "short e"
+    },
+    {
+      "word": "ten",
+      "partOfSpeech": "noun",
+      "definition": "The number after nine.",
+      "clue": "Five plus five",
+      "phonics": "short e"
+    },
+    {
+      "word": "net",
+      "partOfSpeech": "noun",
+      "definition": "A mesh made of joined threads.",
+      "clue": "Catch a fish with this mesh",
+      "phonics": "short e"
+    },
+    {
+      "word": "wet",
+      "partOfSpeech": "adjective",
+      "definition": "Covered or soaked with water.",
+      "clue": "How you feel after a splash",
+      "phonics": "short e"
+    },
+    {
+      "word": "jet",
+      "partOfSpeech": "noun",
+      "definition": "A fast airplane powered by engines that push out gas.",
+      "clue": "A fast airplane",
+      "phonics": "short e"
+    },
+    {
+      "word": "wig",
+      "partOfSpeech": "noun",
+      "definition": "A covering of artificial hair.",
+      "clue": "Hair you can put on and take off",
+      "phonics": "short i"
+    },
+    {
+      "word": "dig",
+      "partOfSpeech": "verb",
+      "definition": "To make a hole in the ground.",
+      "clue": "Make a hole with a shovel",
+      "phonics": "short i"
+    },
+    {
+      "word": "pin",
+      "partOfSpeech": "noun",
+      "definition": "A small pointed piece of metal.",
+      "clue": "A tiny pointed fastener",
+      "phonics": "short i"
+    },
+    {
+      "word": "sit",
+      "partOfSpeech": "verb",
+      "definition": "To rest on your bottom.",
+      "clue": "Rest on a chair",
+      "phonics": "short i"
+    },
+    {
+      "word": "lip",
+      "partOfSpeech": "noun",
+      "definition": "One of the soft edges of the mouth.",
+      "clue": "An edge of your mouth",
+      "phonics": "short i"
+    },
+    {
+      "word": "log",
+      "partOfSpeech": "noun",
+      "definition": "A thick piece of a tree trunk.",
+      "clue": "A piece of wood from a trunk",
+      "phonics": "short o"
+    },
+    {
+      "word": "pot",
+      "partOfSpeech": "noun",
+      "definition": "A deep container used for cooking.",
+      "clue": "Make soup in this",
+      "phonics": "short o"
+    },
+    {
+      "word": "hot",
+      "partOfSpeech": "adjective",
+      "definition": "Having a high temperature.",
+      "clue": "The opposite of cold",
+      "phonics": "short o"
+    },
+    {
+      "word": "hop",
+      "partOfSpeech": "verb",
+      "definition": "To make a small jump.",
+      "clue": "Jump like a bunny",
+      "phonics": "short o"
+    },
+    {
+      "word": "mop",
+      "partOfSpeech": "noun",
+      "definition": "A tool used to wash floors.",
+      "clue": "Clean a wet floor with this",
+      "phonics": "short o"
+    },
+    {
+      "word": "cup",
+      "partOfSpeech": "noun",
+      "definition": "A small container for drinking.",
+      "clue": "Drink water from this",
+      "phonics": "short u"
+    },
+    {
+      "word": "mud",
+      "partOfSpeech": "noun",
+      "definition": "Soft earth mixed with water.",
+      "clue": "Wet dirt",
+      "phonics": "short u"
+    },
+    {
+      "word": "rug",
+      "partOfSpeech": "noun",
+      "definition": "A piece of thick cloth covering part of a floor.",
+      "clue": "A small floor covering",
+      "phonics": "short u"
+    },
+    {
+      "word": "bug",
+      "partOfSpeech": "noun",
+      "definition": "A small insect or similar creature.",
+      "clue": "A little crawling creature",
+      "phonics": "short u"
+    },
+    {
+      "word": "hug",
+      "partOfSpeech": "verb",
+      "definition": "To hold someone close with your arms.",
+      "clue": "Give someone a squeeze",
+      "phonics": "short u"
+    },
+    {
+      "word": "cut",
+      "partOfSpeech": "verb",
+      "definition": "To divide something with a sharp edge.",
+      "clue": "Use scissors to do this",
+      "phonics": "short u"
+    },
+    {
+      "word": "nut",
+      "partOfSpeech": "noun",
+      "definition": "A seed with a hard shell.",
+      "clue": "A squirrel may eat this",
+      "phonics": "short u"
+    },
+    {
+      "word": "bus",
+      "partOfSpeech": "noun",
+      "definition": "A large vehicle that carries passengers.",
+      "clue": "Ride this to school",
+      "phonics": "short u"
+    }
+  ]
+}
